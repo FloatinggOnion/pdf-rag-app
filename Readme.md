@@ -1,3 +1,5 @@
+
+
 # PageSage: PDF RAG Web Application
 *PageSage* is a web application that uses **Retrieval Augmented Generation (RAG)** to allow users to communicate with a PDF document.
 <br>
@@ -5,7 +7,7 @@ It works by vectorizing uploaded pdfs and then using a pre-trained model to gene
 
 ## How It's Built
 - The frontend is built with ReactJS and TypeScript.
-- The frontend is built with FastAPI.
+- The backend is built with FastAPI.
 - Embeddings are generated using Langchain Sentence Transformers.
 - The vector storage is using ChromaDB.
 - The prompts are processed in context by Google Gemini API.
